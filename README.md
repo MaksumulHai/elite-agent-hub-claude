@@ -53,6 +53,99 @@ The production-ready files will be in the `dist` folder.
 npm run preview
 ```
 
+## 🚀 Deploy & Preview the Website
+
+Since local development servers may not be accessible in all environments, here are the easiest ways to preview and deploy your website:
+
+### Option 1: Deploy to Vercel (Recommended - Fastest)
+
+1. **Push your code to GitHub** (if not already done)
+2. Go to [vercel.com](https://vercel.com)
+3. Click "Add New Project"
+4. Import your GitHub repository
+5. Vercel will auto-detect the Vite settings
+6. Click "Deploy"
+7. **Your site will be live in ~1 minute!**
+
+**Or use Vercel CLI:**
+```bash
+npm install -g vercel
+vercel login
+vercel
+```
+
+### Option 2: Deploy to Netlify
+
+1. **Push your code to GitHub** (if not already done)
+2. Go to [netlify.com](https://netlify.com)
+3. Click "Add new site" → "Import an existing project"
+4. Connect your GitHub repository
+5. Build settings:
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+6. Click "Deploy"
+7. **Your site will be live in ~2 minutes!**
+
+**Or drag & drop the `dist` folder:**
+1. Build your site: `npm run build`
+2. Go to [app.netlify.com/drop](https://app.netlify.com/drop)
+3. Drag the `dist` folder onto the page
+4. **Instant preview!**
+
+### Option 3: GitHub Pages
+
+1. Install the `gh-pages` package:
+```bash
+npm install --save-dev gh-pages
+```
+
+2. Add to `package.json` scripts:
+```json
+"deploy": "vite build && gh-pages -d dist"
+```
+
+3. Update `vite.config.ts` with your repo name:
+```typescript
+export default defineConfig({
+  base: '/elite-agent-hub-claude/',
+  // ... rest of config
+})
+```
+
+4. Deploy:
+```bash
+npm run deploy
+```
+
+5. Enable GitHub Pages in your repo settings (Settings → Pages → Source: gh-pages branch)
+
+### Option 4: Local Build Preview
+
+If you just want to see the built files locally:
+
+```bash
+npm run build
+npm run preview
+```
+
+Then try accessing: `http://localhost:4173`
+
+### Quick Preview (No Setup Required)
+
+The easiest way to preview **right now**:
+
+1. **Use Netlify Drop** (no account needed):
+   - Run: `npm run build`
+   - Visit: [app.netlify.com/drop](https://app.netlify.com/drop)
+   - Drag the `dist` folder
+   - Get an instant preview link!
+
+2. **Use Vercel CLI** (fastest):
+   ```bash
+   npx vercel --prod
+   ```
+   Follow the prompts and get a live URL in seconds!
+
 ## Project Structure
 
 ```
