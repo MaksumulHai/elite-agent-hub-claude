@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bg-slate text-gray-900 font-sans;
+  }
+}
+
+@layer utilities {
+  .glow-hover {
+    @apply transition-all duration-300 shadow-glow hover:shadow-glow-strong hover:scale-110;
+  }
+
+  .btn-primary {
+    @apply bg-primary-blue text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 hover:shadow-glow-strong hover:scale-105;
+  }
+
+  .btn-gold {
+    @apply bg-cta-gold text-primary-navy px-8 py-4 rounded-xl font-bold text-lg transition-all duration-300 hover:shadow-glow-strong hover:scale-105;
+  }
+}

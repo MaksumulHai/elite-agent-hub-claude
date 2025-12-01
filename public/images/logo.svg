@@ -1,0 +1,19 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Headset band -->
+  <path d="M12 20C12 11.1634 19.1634 4 28 4C36.8366 4 44 11.1634 44 20V28H40V20C40 13.3726 34.6274 8 28 8C21.3726 8 16 13.3726 16 20V28H12V20Z" fill="#2563eb"/>
+
+  <!-- Left ear cup -->
+  <rect x="4" y="24" width="12" height="16" rx="4" fill="#2563eb"/>
+  <rect x="6" y="26" width="8" height="12" rx="2" fill="#00ccff"/>
+
+  <!-- Right ear cup -->
+  <rect x="32" y="24" width="12" height="16" rx="4" fill="#2563eb"/>
+  <rect x="34" y="26" width="8" height="12" rx="2" fill="#00ccff"/>
+
+  <!-- Microphone boom -->
+  <path d="M4 36L4 40C4 41.1046 4.89543 42 6 42H10C11.1046 42 12 41.1046 12 40V38" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Microphone -->
+  <circle cx="12" cy="42" r="4" fill="#2563eb"/>
+  <circle cx="12" cy="42" r="2" fill="#00ccff"/>
+</svg>
